@@ -1,8 +1,10 @@
-﻿# AI Horror Mods: Claude Opus 5.6 vs Gemini 4 Neon
+# AI Horror Mods: Claude Opus 5.6 vs Gemini 4 Neon
 
-The two Minecraft horror mods from **The Block Tapes** video "Claude Opus 5.6 vs Gemini 4 Neon: Coding a Minecraft Horror Mod". Each AI got the same starter project and the same job, and built its own stalking monster, survival rule, custom sounds, and survival item.
+The two Minecraft monsters from **The Block Tapes** video "Two AIs Built a Minecraft Monster. Gary Has to Survive Both." Each AI got the same prompt, word for word, and built its own monster.
 
 Free, for **Minecraft Java 1.21.1 with Fabric**.
+
+> **Warning: do not use the Ash Censer (Gemini's mod).** Right-clicking with it can crash the game. Holding it is fine. The mod is left exactly as the AI handed it in. Use a new test world or make a backup first.
 
 ## Download
 
@@ -12,30 +14,21 @@ Free, for **Minecraft Java 1.21.1 with Fabric**.
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.1.
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api) for 1.21.1.
-3. Put Fabric API and the horror mod `.jar` files in your `mods` folder.
-4. Start the Fabric 1.21.1 profile.
-
-You can use one horror mod or both together. On a server, the server and every player need the same files.
+3. Put Fabric API and one or both horror mods in your `mods` folder.
+4. Start the Fabric 1.21.1 profile. On a server, the server and every player need the same files.
 
 ## The Understudy (Claude Opus 5.6)
 
-**The Rule:** It can only walk in your footsteps — **never go back the way you came.**
+It can only walk in your footsteps, so never go back the way you came. Water breaks the trail.
 
-- Your footsteps glow and burn behind you while you aren't looking.
-- **New ground is safe** until you walk on it; **water, a 3-wide gap, or a swept floor** breaks the trail.
-- Over the night it steals your **steps**, your **face**, and finally your **name** (`<you> joined the game`).
-- **Stage Broom:** Craft with **2 Sticks** over **3 Straw** (wheat, sugar cane, or bamboo). Right-click to sweep away footprints within 4 blocks (10 uses, 10s cooldown).
+- It comes by itself on the first night. With cheats on: `/opus_horror start` and `/opus_horror stop`
+- **Stage Broom** (2 sticks over 3 straw: wheat, sugar cane or bamboo): sweeps away your footprints
 
 ## The Hollow Crown (Gemini 4 Neon)
 
-**The Rule:** When it looks upon you and bows, **kneel (crouch) and stare at the ground without moving until its low bell dismisses you** — stand tall or look up too early, and it hunts.
+If it bows, crouch, look at the ground and hold still until the bell. Look up too early and it hunts you.
 
-- Listen for the distant bronze bell, creaking stilts, and torches snuffing out behind you.
-- **Ash Censer:** Craft with **4 Iron Ingots** in a diamond around **1 Coal or Charcoal**. Hold it to hear when it's watching and when it's safe to look up; right-click to calm a chase so you can kneel on the spot (6 uses, 10s cooldown).
-
-## Check your download (optional)
-
-The SHA-256 fingerprints are in `SHA256SUMS.txt` on the release page.
+- It comes by itself on the first night. With cheats on: `/neon_horror start` and `/neon_horror stop`
 
 ## License
 
