@@ -1,5 +1,5 @@
 # AI Horror Mods: Claude Opus 5.6 vs Gemini 4 Neon
-
+WARNING: right-clicking with the Ash Censer (Gemini's mod) can crash the game. Holding it is fine. Use a new test world or make a backup first.
 The two Minecraft monsters from **The Block Tapes** video "Two AIs Built a Minecraft Monster. Gary Has to Survive Both." Each AI got the same prompt, word for word, and built its own monster.
 
 Free, for **Minecraft Java 1.21.1 with Fabric**.
